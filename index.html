@@ -27,6 +27,10 @@
     .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.45rem;font-weight:700;letter-spacing:.02em;color:var(--olive);text-decoration:none}
     .brand span{color:var(--gold)}
     .nav-cta{background:var(--olive);color:white;text-decoration:none;font-weight:700;font-size:.88rem;padding:11px 18px;border-radius:999px}
+    .nav-actions{display:flex;align-items:center;gap:14px}
+    .language-switcher{display:flex;gap:4px;padding:4px;background:rgba(255,253,249,.8);border:1px solid rgba(197,161,91,.45);border-radius:999px}
+    .language-switcher button{border:0;background:transparent;color:var(--olive);font:700 .78rem Montserrat,Arial,sans-serif;padding:7px 10px;border-radius:999px;cursor:pointer}
+    .language-switcher button.active{background:var(--olive);color:#fff}
     .hero{max-width:1120px;margin:auto;padding:54px 22px 64px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
     .eyebrow{font-family:Allura,cursive;font-size:2.15rem;line-height:1;color:var(--gold);margin:0 0 8px}
     h1,h2{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.05;margin:0;color:#454036}
@@ -76,8 +80,9 @@
       .hero,.grid,.bloom .wrap{grid-template-columns:1fr}
       .hero{padding-top:36px;gap:30px}
       .hero-photo{max-width:520px;margin:auto;width:100%}.gallery{grid-template-columns:1fr}.gallery img{height:560px}.bloom-photo img{height:560px}
-      .nav{align-items:flex-start}
+      .nav{align-items:flex-start;flex-wrap:wrap}
       .brand{font-size:1.2rem}
+      .nav-actions{margin-left:auto}
       .nav-cta{white-space:nowrap;padding:10px 14px}
       .floating-buttons{right:12px;bottom:12px}
       .floating-button{min-width:138px;padding:11px 15px}
@@ -88,7 +93,14 @@
   <header class="topbar">
     <nav class="nav" aria-label="Navegación principal">
       <a class="brand" href="#inicio">Heavenly Roses <span>Floral Studio</span></a>
-      <a class="nav-cta" href="https://wa.me/14076400867?text=Hola%2C%20Helena.%20Quiero%20mi%20bouquet.%20%C2%BFMe%20ayudas%20a%20seleccionar%20el%20dise%C3%B1o%20perfecto%20para%20mi%20ocasi%C3%B3n%3F" target="_blank" rel="noopener">Quiero mi bouquet</a>
+      <div class="nav-actions">
+        <div class="language-switcher" aria-label="Idioma / Language / Idioma">
+          <button type="button" data-lang="es" class="active">ES</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="pt">PT</button>
+        </div>
+        <a class="nav-cta" data-i18n="navCta" href="https://wa.me/14076400867?text=Hola%2C%20Helena.%20Quiero%20mi%20bouquet.%20%C2%BFMe%20ayudas%20a%20seleccionar%20el%20dise%C3%B1o%20perfecto%20para%20mi%20ocasi%C3%B3n%3F" target="_blank" rel="noopener" data-i18n="navCta">Quiero mi bouquet</a>
+      </div>
     </nav>
   </header>
 
@@ -96,48 +108,48 @@
     <section class="hero">
       <div>
         <p class="eyebrow">Beautiful moments begin with flowers</p>
-        <h1>Sorprende a tu persona especial con un bouquet creado solo para ella</h1>
+        <h1 data-i18n="heroTitle">Sorprende a tu persona especial con un bouquet creado solo para ella</h1>
         <div class="lead">
-          <p>Hola, corazón. Soy Helena, florista en Jacksonville.</p>
-          <p>Te ayudo a seleccionar las flores, los colores y el diseño perfecto para tu ocasión.</p>
-          <p>Es un placer ayudarte a crear ese detalle especial que hable por ti.</p>
-          <p>También creo experiencias florales para grupos y eventos con mi Bloom Bar Cart-Experience.</p>
+          <p data-i18n="lead1">Hola, corazón. Soy Helena, florista en Jacksonville.</p>
+          <p data-i18n="lead2">Te ayudo a seleccionar las flores, los colores y el diseño perfecto para tu ocasión.</p>
+          <p data-i18n="lead3">Es un placer ayudarte a crear ese detalle especial que hable por ti.</p>
+          <p data-i18n="bloomText1">También creo experiencias florales para grupos y eventos con mi Bloom Bar Cart-Experience.</p>
         </div>
         <div class="actions">
-          <a class="button" href="https://wa.me/14076400867?text=Hola%2C%20Helena.%20Quiero%20mi%20bouquet.%20%C2%BFMe%20ayudas%20a%20seleccionar%20el%20dise%C3%B1o%20perfecto%20para%20mi%20ocasi%C3%B3n%3F" target="_blank" rel="noopener">WhatsApp · Quiero mi bouquet</a>
+          <a class="button" href="https://wa.me/14076400867?text=Hola%2C%20Helena.%20Quiero%20mi%20bouquet.%20%C2%BFMe%20ayudas%20a%20seleccionar%20el%20dise%C3%B1o%20perfecto%20para%20mi%20ocasi%C3%B3n%3F" target="_blank" rel="noopener"> <span data-i18n="whatsappCta">WhatsApp · Quiero mi bouquet</span></a>
           <a class="button secondary" href="https://www.instagram.com/heavenlyrosesjax" target="_blank" rel="noopener">Instagram</a>
-          <span class="location">📍 Jacksonville y alrededores · Delivery disponible</span>
+          <span class="location" data-i18n="location">📍 Jacksonville y alrededores · Delivery disponible</span>
         </div>
         <div class="english-note" lang="en">
-          <p><strong>Prefer English?</strong> I’ll be happy to help you create a custom bouquet for your special occasion. You don’t need WhatsApp—text, call, or email me.</p>
+          <p data-i18n-html="contactNote"><strong>¿Prefieres otro idioma?</strong> Cambia la página arriba. Si no usas WhatsApp, puedes enviarme un texto, llamarme o escribirme por correo.</p>
           <div class="contact-actions">
-            <a href="sms:+14076400867?&amp;body=Hi%20Helena%2C%20I%27d%20like%20to%20order%20a%20custom%20bouquet.">Text me</a>
-            <a href="tel:+14076400867">Call me</a>
-            <a href="mailto:heavenlyrosesjax@gmail.com?subject=Custom%20bouquet%20inquiry">Email me</a>
+            <a href="sms:+14076400867?&amp;body=Hi%20Helena%2C%20I%27d%20like%20to%20order%20a%20custom%20bouquet." data-i18n="textMe">Envíame un texto</a>
+            <a href="tel:+14076400867" data-i18n="callMe">Llámame</a>
+            <a href="mailto:heavenlyrosesjax@gmail.com?subject=Custom%20bouquet%20inquiry" data-i18n="emailMe">Escríbeme</a>
           </div>
         </div>
       </div>
       <figure class="hero-photo">
         <img src="assets/bouquet-pastel.svg" alt="Bouquet personalizado real de Heavenly Roses con flores naturales en tonos pastel">
-        <figcaption class="photo-note">Flores naturales, diseñadas especialmente para ti.</figcaption>
+        <figcaption class="photo-note" data-i18n="photoNote">Flores naturales, diseñadas especialmente para ti.</figcaption>
       </figure>
     </section>
 
     <section class="section" aria-label="Trabajos reales de Heavenly Roses">
       <div class="wrap">
         <p class="eyebrow" style="text-align:center">Heavenly Roses</p>
-        <h2 style="text-align:center">Bouquets reales, creados con amor</h2>
+        <h2 style="text-align:center" data-i18n="galleryTitle">Bouquets reales, creados con amor</h2>
         <div class="gallery">
-          <figure><img src="assets/bouquet-pastel.svg" alt="Bouquet real en tonos pastel de Heavenly Roses"><figcaption>Delicado y romántico</figcaption></figure>
-          <figure><img src="assets/bouquet-color.svg" alt="Bouquet real con rosas y flores de colores de Heavenly Roses"><figcaption>Color, amor y personalidad</figcaption></figure>
-          <figure><img src="assets/arreglo-floral.svg" alt="Arreglo floral real con flores naturales de Heavenly Roses"><figcaption>Flores que hablan por ti</figcaption></figure>
+          <figure><img src="assets/bouquet-pastel.svg" alt="Bouquet real en tonos pastel de Heavenly Roses"><figcaption data-i18n="gallery1">Delicado y romántico</figcaption></figure>
+          <figure><img src="assets/bouquet-color.svg" alt="Bouquet real con rosas y flores de colores de Heavenly Roses"><figcaption data-i18n="gallery2">Color, amor y personalidad</figcaption></figure>
+          <figure><img src="assets/arreglo-floral.svg" alt="Arreglo floral real con flores naturales de Heavenly Roses"><figcaption data-i18n="gallery3">Flores que hablan por ti</figcaption></figure>
         </div>
       </div>
     </section>
 
     <section class="section offer">
       <div class="wrap">
-        <p>En Jacksonville, ayudo a cada persona detallista a sorprender a su persona especial con un bouquet personalizado, acompañándola en cada paso para seleccionar las flores, los colores y el diseño perfecto para su ocasión.</p>
+        <p data-i18n="offer">En Jacksonville, ayudo a cada persona detallista a sorprender a su persona especial con un bouquet personalizado, acompañándola en cada paso para seleccionar las flores, los colores y el diseño perfecto para su ocasión.</p>
       </div>
     </section>
 
@@ -145,20 +157,20 @@
       <div class="wrap">
         <div class="grid">
           <article class="card">
-            <h2>Qué incluye</h2>
+            <h2 data-i18n="includesTitle">Qué incluye</h2>
             <ul>
-              <li>Mi acompañamiento y sugerencias en cada paso</li>
-              <li>Bouquet personalizado con flores naturales</li>
-              <li>Flores, colores y diseño seleccionados para tu ocasión</li>
-              <li>Delivery disponible en Jacksonville y alrededores</li>
+              <li data-i18n="include1">Mi acompañamiento y sugerencias en cada paso</li>
+              <li data-i18n="include2">Bouquet personalizado con flores naturales</li>
+              <li data-i18n="include3">Flores, colores y diseño seleccionados para tu ocasión</li>
+              <li data-i18n="include4">Delivery disponible en Jacksonville y alrededores</li>
             </ul>
           </article>
 
           <article class="card">
-            <h2>Precio</h2>
-            <p class="price">Consultar por WhatsApp</p>
-            <p>Cada bouquet se crea especialmente para ti. Escríbeme y es un placer ayudarte a seleccionar el diseño perfecto para tu ocasión y tu presupuesto.</p>
-            <p><a class="button" href="https://wa.me/14076400867?text=Hola%2C%20Helena.%20Quiero%20mi%20bouquet.%20%C2%BFMe%20ayudas%20a%20seleccionar%20el%20dise%C3%B1o%20perfecto%20para%20mi%20ocasi%C3%B3n%3F" target="_blank" rel="noopener">Quiero mi bouquet</a></p>
+            <h2 data-i18n="priceTitle">Precio</h2>
+            <p class="price" data-i18n="price">Consultar por WhatsApp</p>
+            <p data-i18n="priceText">Cada bouquet se crea especialmente para ti. Escríbeme y es un placer ayudarte a seleccionar el diseño perfecto para tu ocasión y tu presupuesto.</p>
+            <p><a class="button" href="https://wa.me/14076400867?text=Hola%2C%20Helena.%20Quiero%20mi%20bouquet.%20%C2%BFMe%20ayudas%20a%20seleccionar%20el%20dise%C3%B1o%20perfecto%20para%20mi%20ocasi%C3%B3n%3F" target="_blank" rel="noopener" data-i18n="navCta">Quiero mi bouquet</a></p>
           </article>
         </div>
       </div>
@@ -169,12 +181,12 @@
         <figure class="bloom-photo" style="margin:0"><img src="assets/bloom-bar-cart.svg" alt="Bloom Bar Cart real de Heavenly Roses con flores naturales"></figure>
         <div>
           <p class="script">Bloom Bar Cart-Experience</p>
-          <h2>Experiencias florales para grupos y eventos</h2>
+          <h2 data-i18n="bloomTitle">Experiencias florales para grupos y eventos</h2>
         </div>
         <div>
-          <p>También creo experiencias florales para grupos y eventos con mi Bloom Bar Cart-Experience.</p>
-          <p>Cuéntame tu fecha y tu celebración. Es un placer siempre asistirte.</p>
-          <p><a class="button" href="https://wa.me/14076400867?text=Hola%2C%20Helena.%20Quiero%20informaci%C3%B3n%20sobre%20tu%20Bloom%20Bar%20Cart-Experience%20para%20mi%20evento." target="_blank" rel="noopener">Consultar mi evento</a></p>
+          <p data-i18n="bloomText1">También creo experiencias florales para grupos y eventos con mi Bloom Bar Cart-Experience.</p>
+          <p data-i18n="bloomText2">Cuéntame tu fecha y tu celebración. Es un placer siempre asistirte.</p>
+          <p><a class="button" href="https://wa.me/14076400867?text=Hola%2C%20Helena.%20Quiero%20informaci%C3%B3n%20sobre%20tu%20Bloom%20Bar%20Cart-Experience%20para%20mi%20evento." target="_blank" rel="noopener" data-i18n="eventCta">Consultar mi evento</a></p>
         </div>
       </div>
     </section>
@@ -182,7 +194,7 @@
 
   <footer>
     <a class="brand" href="#inicio">Heavenly Roses Floral Studio</a>
-    <p>Helena Ocampo · Florist · Jacksonville, Florida</p>
+    <p data-i18n="footerRole">Helena Ocampo · Florista · Jacksonville, Florida</p>
     <p><a href="https://wa.me/14076400867" target="_blank" rel="noopener">WhatsApp (407) 640-0867</a> · <a href="mailto:heavenlyrosesjax@gmail.com">heavenlyrosesjax@gmail.com</a></p>
     <p><a href="https://www.instagram.com/heavenlyrosesjax" target="_blank" rel="noopener">Instagram @heavenlyrosesjax</a> · <a href="https://www.facebook.com/heavenlyrosesjax" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@heavenlyrosesjax" target="_blank" rel="noopener">TikTok</a></p>
     <p>God is the CEO of this dream.</p>
@@ -198,5 +210,124 @@
       WhatsApp
     </a>
   </div>
+
+  <script>
+    const translations = {
+      es: {
+        title: 'Heavenly Roses Floral Studio | Bouquets personalizados en Jacksonville',
+        navCta: 'Quiero mi bouquet',
+        heroTitle: 'Sorprende a tu persona especial con un bouquet creado solo para ella',
+        lead1: 'Hola, corazón. Soy Helena, florista en Jacksonville.',
+        lead2: 'Te ayudo a seleccionar las flores, los colores y el diseño perfecto para tu ocasión.',
+        lead3: 'Es un placer ayudarte a crear ese detalle especial que hable por ti.',
+        lead4: 'También creo experiencias florales para grupos y eventos con mi Bloom Bar Cart-Experience.',
+        whatsappCta: 'WhatsApp · Quiero mi bouquet',
+        location: '📍 Jacksonville y alrededores · Delivery disponible',
+        contactNote: '<strong>¿Prefieres otro idioma?</strong> Cambia la página arriba. Si no usas WhatsApp, puedes enviarme un texto, llamarme o escribirme por correo.',
+        textMe: 'Envíame un texto', callMe: 'Llámame', emailMe: 'Escríbeme',
+        photoNote: 'Flores naturales, diseñadas especialmente para ti.',
+        galleryTitle: 'Bouquets reales, creados con amor',
+        gallery1: 'Delicado y romántico', gallery2: 'Color, amor y personalidad', gallery3: 'Flores que hablan por ti',
+        offer: 'En Jacksonville, ayudo a cada persona detallista a sorprender a su persona especial con un bouquet personalizado, acompañándola en cada paso para seleccionar las flores, los colores y el diseño perfecto para su ocasión.',
+        includesTitle: 'Qué incluye',
+        include1: 'Mi acompañamiento y sugerencias en cada paso',
+        include2: 'Bouquet personalizado con flores naturales',
+        include3: 'Flores, colores y diseño seleccionados para tu ocasión',
+        include4: 'Delivery disponible en Jacksonville y alrededores',
+        priceTitle: 'Precio', price: 'Consultar por WhatsApp',
+        priceText: 'Cada bouquet se crea especialmente para ti. Escríbeme y es un placer ayudarte a seleccionar el diseño perfecto para tu ocasión y tu presupuesto.',
+        bloomTitle: 'Experiencias florales para grupos y eventos',
+        bloomText1: 'También creo experiencias florales para grupos y eventos con mi Bloom Bar Cart-Experience.',
+        bloomText2: 'Cuéntame tu fecha y tu celebración. Es un placer siempre asistirte.',
+        eventCta: 'Consultar mi evento',
+        footerRole: 'Helena Ocampo · Florista · Jacksonville, Florida'
+      },
+      en: {
+        title: 'Heavenly Roses Floral Studio | Custom Bouquets in Jacksonville',
+        navCta: 'I want my bouquet',
+        heroTitle: 'Surprise your special someone with a bouquet created just for them',
+        lead1: 'Hello, sweetheart. I’m Helena, a florist in Jacksonville.',
+        lead2: 'I’ll help you choose the flowers, colors, and perfect design for your occasion.',
+        lead3: 'It’s my pleasure to help you create a special detail that speaks for you.',
+        lead4: 'I also create floral experiences for groups and events with my Bloom Bar Cart Experience.',
+        whatsappCta: 'WhatsApp · I want my bouquet',
+        location: '📍 Jacksonville and surrounding areas · Delivery available',
+        contactNote: '<strong>Don’t use WhatsApp?</strong> No problem. Text, call, or email me and I’ll be happy to assist you.',
+        textMe: 'Text me', callMe: 'Call me', emailMe: 'Email me',
+        photoNote: 'Natural flowers, designed especially for you.',
+        galleryTitle: 'Real bouquets, created with love',
+        gallery1: 'Delicate and romantic', gallery2: 'Color, love, and personality', gallery3: 'Flowers that speak for you',
+        offer: 'In Jacksonville, I help thoughtful people surprise their special someone with a custom bouquet, guiding them every step of the way to choose the flowers, colors, and perfect design for their occasion.',
+        includesTitle: 'What’s included',
+        include1: 'My guidance and suggestions every step of the way',
+        include2: 'A custom bouquet with natural flowers',
+        include3: 'Flowers, colors, and design selected for your occasion',
+        include4: 'Delivery available in Jacksonville and surrounding areas',
+        priceTitle: 'Price', price: 'Ask on WhatsApp',
+        priceText: 'Every bouquet is created especially for you. Message me and I’ll be happy to help you choose the perfect design for your occasion and budget.',
+        bloomTitle: 'Floral experiences for groups and events',
+        bloomText1: 'I also create floral experiences for groups and events with my Bloom Bar Cart Experience.',
+        bloomText2: 'Tell me your date and celebration. It’s always my pleasure to assist you.',
+        eventCta: 'Ask about my event',
+        footerRole: 'Helena Ocampo · Florist · Jacksonville, Florida'
+      },
+      pt: {
+        title: 'Heavenly Roses Floral Studio | Buquês personalizados em Jacksonville',
+        navCta: 'Quero meu buquê',
+        heroTitle: 'Surpreenda sua pessoa especial com um buquê criado só para ela',
+        lead1: 'Olá, querida. Sou Helena, florista em Jacksonville.',
+        lead2: 'Ajudo você a escolher as flores, as cores e o design perfeito para a sua ocasião.',
+        lead3: 'É um prazer ajudar você a criar um detalhe especial que fale por você.',
+        lead4: 'Também crio experiências florais para grupos e eventos com meu Bloom Bar Cart Experience.',
+        whatsappCta: 'WhatsApp · Quero meu buquê',
+        location: '📍 Jacksonville e arredores · Entrega disponível',
+        contactNote: '<strong>Não usa WhatsApp?</strong> Sem problema. Envie uma mensagem de texto, ligue ou escreva por e-mail. Será um prazer atender você.',
+        textMe: 'Enviar texto', callMe: 'Ligar', emailMe: 'Enviar e-mail',
+        photoNote: 'Flores naturais, criadas especialmente para você.',
+        galleryTitle: 'Buquês reais, criados com amor',
+        gallery1: 'Delicado e romântico', gallery2: 'Cor, amor e personalidade', gallery3: 'Flores que falam por você',
+        offer: 'Em Jacksonville, ajudo cada pessoa atenciosa a surpreender sua pessoa especial com um buquê personalizado, acompanhando cada passo para escolher as flores, as cores e o design perfeito para a ocasião.',
+        includesTitle: 'O que está incluído',
+        include1: 'Meu acompanhamento e sugestões em cada passo',
+        include2: 'Buquê personalizado com flores naturais',
+        include3: 'Flores, cores e design escolhidos para a sua ocasião',
+        include4: 'Entrega disponível em Jacksonville e arredores',
+        priceTitle: 'Preço', price: 'Consultar no WhatsApp',
+        priceText: 'Cada buquê é criado especialmente para você. Escreva para mim e será um prazer ajudar você a escolher o design perfeito para a sua ocasião e orçamento.',
+        bloomTitle: 'Experiências florais para grupos e eventos',
+        bloomText1: 'Também crio experiências florais para grupos e eventos com meu Bloom Bar Cart Experience.',
+        bloomText2: 'Conte-me sua data e sua celebração. É sempre um prazer atender você.',
+        eventCta: 'Consultar meu evento',
+        footerRole: 'Helena Ocampo · Florista · Jacksonville, Flórida'
+      }
+    };
+
+    function setLanguage(lang) {
+      const dictionary = translations[lang] || translations.es;
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+      document.title = dictionary.title;
+      document.querySelectorAll('[data-i18n]').forEach((element) => {
+        const key = element.dataset.i18n;
+        if (dictionary[key]) element.textContent = dictionary[key];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach((element) => {
+        const key = element.dataset.i18nHtml;
+        if (dictionary[key]) element.innerHTML = dictionary[key];
+      });
+      document.querySelectorAll('.language-switcher button').forEach((button) => {
+        button.classList.toggle('active', button.dataset.lang === lang);
+        button.setAttribute('aria-pressed', button.dataset.lang === lang ? 'true' : 'false');
+      });
+      try { localStorage.setItem('heavenly-roses-language', lang); } catch (error) {}
+    }
+
+    document.querySelectorAll('.language-switcher button').forEach((button) => {
+      button.addEventListener('click', () => setLanguage(button.dataset.lang));
+    });
+
+    let savedLanguage = 'es';
+    try { savedLanguage = localStorage.getItem('heavenly-roses-language') || 'es'; } catch (error) {}
+    setLanguage(savedLanguage);
+  </script>
 </body>
 </html>
