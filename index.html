@@ -9,29 +9,29 @@
   <meta property="og:description" content="Sorprende a tu persona especial con un bouquet creado solo para ella. Jacksonville y alrededores.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/bouquet-pastel.svg">
-  <link rel="icon" href="assets/logo-heavenly-roses.svg">
+  <link rel="icon" href="assets/logo-hr-circular-palo-de-rosa.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     :root{
-      --ivory:#f5f0e8; --blush:#ebcfd3; --dusty:#e8d9d5; --sage:#c7d0bf;
-      --olive:#68745a; --gold:#c5a15b; --ink:#3f3a33; --white:#fffdf9;
+      --white:#ffffff; --blush:#f4dee2; --palo:#e8bfc4; --rose:#d9a7b0; --sage:#c7d0bf; --gray:#e6e4e1;
+      --olive:#5f6d52; --gold:#b98f45; --ink:#38332e;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{margin:0;background:var(--ivory);color:var(--ink);font-family:Montserrat,Arial,sans-serif;line-height:1.65}
+    body{margin:0;background:linear-gradient(180deg,#fff 0%,var(--blush) 42%,#fff 100%);color:var(--ink);font-family:Montserrat,Arial,sans-serif;line-height:1.65}
     a{color:inherit}
-    .topbar{position:sticky;top:0;z-index:10;background:rgba(245,240,232,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(197,161,91,.35)}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(197,161,91,.35)}
     .nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
     .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.45rem;font-weight:700;letter-spacing:.02em;color:var(--olive);text-decoration:none}
     .brand span{color:var(--gold)}
     .nav-cta{background:var(--olive);color:white;text-decoration:none;font-weight:700;font-size:.88rem;padding:11px 18px;border-radius:999px}
     .nav-actions{display:flex;align-items:center;gap:14px}
-    .language-switcher{display:flex;gap:4px;padding:4px;background:rgba(255,253,249,.8);border:1px solid rgba(197,161,91,.45);border-radius:999px}
+    .language-switcher{display:flex;gap:4px;padding:4px;background:#fff;border:1px solid rgba(197,161,91,.45);border-radius:999px}
     .language-switcher button{border:0;background:transparent;color:var(--olive);font:700 .78rem Montserrat,Arial,sans-serif;padding:7px 10px;border-radius:999px;cursor:pointer}
     .language-switcher button.active{background:var(--olive);color:#fff}
-    .hero{max-width:1120px;margin:auto;padding:54px 22px 64px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+    .hero{background:radial-gradient(circle at 85% 15%,rgba(232,191,196,.55),transparent 34%),linear-gradient(135deg,#fff,var(--blush));max-width:1120px;margin:auto;padding:54px 22px 64px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
     .eyebrow{font-family:Allura,cursive;font-size:2.15rem;line-height:1;color:var(--gold);margin:0 0 8px}
     h1,h2{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.05;margin:0;color:#454036}
     h1{font-size:clamp(2.75rem,6vw,5.1rem);font-weight:600}
@@ -43,33 +43,33 @@
     .button:hover{background:#56634b;transform:translateY(-2px)}
     .location{font-size:.92rem;color:#6d665b}
     .hero-photo{position:relative}.hero-photo::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--gold);border-radius:999px 999px 28px 28px;pointer-events:none}.hero-photo img{display:block;width:100%;height:min(720px,78vh);object-fit:cover;object-position:center;border-radius:999px 999px 28px 28px;box-shadow:0 28px 70px rgba(104,116,90,.22)}
-    .photo-note{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.25rem;text-align:center;color:var(--olive);margin:16px 0 0}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}.gallery figure{margin:0}.gallery img{width:100%;height:520px;object-fit:cover;display:block;border-radius:180px 180px 20px 20px}.gallery figcaption{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.35rem;text-align:center;padding:14px 8px;color:var(--olive)}.bloom-photo img{width:100%;height:620px;object-fit:cover;display:block;border-radius:220px 220px 24px 24px;box-shadow:0 24px 55px rgba(69,64,54,.18)}
+    .photo-note{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.25rem;text-align:center;color:var(--olive);margin:16px 0 0}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}.gallery figure{margin:0;background:#fff;border:1px solid rgba(185,143,69,.35);border-radius:190px 190px 24px 24px;padding:10px 10px 4px;box-shadow:0 18px 42px rgba(95,109,82,.14)}.gallery img{width:100%;height:470px;object-fit:cover;display:block;border-radius:180px 180px 18px 18px}.gallery figcaption{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.35rem;text-align:center;padding:14px 8px;color:var(--olive)}.bloom-photo img{width:100%;height:620px;object-fit:cover;display:block;border-radius:220px 220px 24px 24px;box-shadow:0 24px 55px rgba(69,64,54,.18)}
     .section{padding:70px 22px}
     .wrap{max-width:1120px;margin:auto}
-    .offer{background:linear-gradient(135deg,var(--dusty),var(--blush));text-align:center}
+    .offer{background:linear-gradient(135deg,var(--palo),var(--blush) 55%,var(--sage));text-align:center;border-block:1px solid rgba(185,143,69,.45)}
     .offer p{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.35;max-width:900px;margin:0 auto}
     .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
-    .card{background:rgba(255,253,249,.82);border:1px solid rgba(197,161,91,.35);border-radius:28px;padding:32px;box-shadow:0 16px 40px rgba(104,116,90,.10)}
+    .card{background:#fff;border:1px solid rgba(197,161,91,.35);border-radius:28px;padding:32px;box-shadow:0 16px 40px rgba(104,116,90,.10)}
     .card h2{font-size:2.35rem;margin-bottom:18px}
     ul{list-style:none;padding:0;margin:0}
     li{position:relative;padding:10px 0 10px 34px;border-bottom:1px solid rgba(104,116,90,.14)}
     li:last-child{border-bottom:0}
     li::before{content:"✿";position:absolute;left:2px;color:var(--gold);font-size:1.15rem}
     .price{font-family:"Cormorant Garamond",Georgia,serif;font-size:2.45rem;line-height:1.15;color:var(--olive);margin:4px 0 14px}
-    .bloom{background:var(--sage)}
+    .bloom{background:linear-gradient(135deg,var(--sage),#eef2e9 55%,var(--blush))}
     .bloom .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:38px;align-items:center}
     .script{font-family:Allura,cursive;font-size:2.6rem;color:var(--olive);margin:0}
-    footer{background:#454036;color:#f5f0e8;padding:42px 22px;text-align:center}
-    footer .brand{color:#f5f0e8}
+    footer{background:#46523e;color:#fff;padding:42px 22px;text-align:center}
+    footer .brand{color:#fff}
     footer p{margin:8px 0}
     footer a{color:var(--blush);text-decoration:none;font-weight:600}
-    .button.secondary{background:#fffdf9;color:var(--olive);border:1px solid rgba(104,116,90,.45);box-shadow:none}
-    .button.secondary:hover{background:var(--dusty)}
-    .english-note{margin-top:22px;padding:18px 20px;background:rgba(255,253,249,.72);border-left:3px solid var(--gold);border-radius:0 18px 18px 0;max-width:620px}
+    .button.secondary{background:#fff;color:var(--olive);border:1px solid rgba(104,116,90,.45);box-shadow:none}
+    .button.secondary:hover{background:var(--blush)}
+    .english-note{margin-top:22px;padding:18px 20px;background:rgba(255,255,255,.88);border-left:3px solid var(--gold);border-radius:0 18px 18px 0;max-width:620px}
     .english-note p{margin:0 0 12px}
     .contact-actions{display:flex;flex-wrap:wrap;gap:10px}
     .contact-actions a{display:inline-block;padding:11px 17px;border-radius:999px;background:var(--olive);color:#fff;text-decoration:none;font-weight:700;font-size:.9rem}
-    .contact-actions a:nth-child(2){background:#fffdf9;color:var(--olive);border:1px solid rgba(104,116,90,.45)}
+    .contact-actions a:nth-child(2){background:#fff;color:var(--olive);border:1px solid rgba(104,116,90,.45)}
     .floating-buttons{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;flex-direction:column;gap:12px}
     .floating-button{display:flex;align-items:center;gap:10px;min-width:154px;padding:12px 17px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 14px 34px rgba(69,64,54,.28);transition:transform .2s ease}
     .floating-button:hover{transform:translateY(-2px)}
@@ -110,7 +110,7 @@
         <p class="eyebrow">Beautiful moments begin with flowers</p>
         <h1 data-i18n="heroTitle">Sorprende a tu persona especial con un bouquet creado solo para ella</h1>
         <div class="lead">
-          <p data-i18n="lead1">Hola, corazón. Soy Helena, florista en Jacksonville.</p>
+          <p data-i18n="lead1">Hola. Soy Helena, florista en Jacksonville.</p>
           <p data-i18n="lead2">Te ayudo a seleccionar las flores, los colores y el diseño perfecto para tu ocasión.</p>
           <p data-i18n="lead3">Es un placer ayudarte a crear ese detalle especial que hable por ti.</p>
           <p data-i18n="bloomText1">También creo experiencias florales para grupos y eventos con mi Bloom Bar Cart-Experience.</p>
@@ -142,7 +142,13 @@
         <div class="gallery">
           <figure><img src="assets/bouquet-pastel.svg" alt="Bouquet real en tonos pastel de Heavenly Roses"><figcaption data-i18n="gallery1">Delicado y romántico</figcaption></figure>
           <figure><img src="assets/bouquet-color.svg" alt="Bouquet real con rosas y flores de colores de Heavenly Roses"><figcaption data-i18n="gallery2">Color, amor y personalidad</figcaption></figure>
-          <figure><img src="assets/arreglo-floral.svg" alt="Arreglo floral real con flores naturales de Heavenly Roses"><figcaption data-i18n="gallery3">Flores que hablan por ti</figcaption></figure>
+          <figure><img src="assets/rose-box-floral.svg" alt="Rose Box real con flores en tonos rosa y morado de Heavenly Roses"><figcaption data-i18n="gallery3">Rose Box elegante</figcaption></figure>
+          <figure><img src="assets/bouquet-tulipanes.svg" alt="Bouquet real de tulipanes rosados de Heavenly Roses"><figcaption data-i18n="gallery4">Tulipanes delicados</figcaption></figure>
+          <figure><img src="assets/orchid-rose-box.svg" alt="Arreglo real de rosas rojas y orquídeas blancas de Heavenly Roses"><figcaption data-i18n="gallery5">Rosas y orquídeas</figcaption></figure>
+          <figure><img src="assets/arreglo-floral.svg" alt="Arreglo floral real con flores naturales de Heavenly Roses"><figcaption data-i18n="gallery6">Flores que hablan por ti</figcaption></figure>
+          <figure><img src="assets/bouquet-rosas-rojas.svg" alt="Bouquet real de rosas rojas de Heavenly Roses"><figcaption data-i18n="gallery7">Rosas para enamorar</figcaption></figure>
+          <figure><img src="assets/bouquet-garden.svg" alt="Bouquet Garden real en tonos rosados de Heavenly Roses"><figcaption data-i18n="gallery8">Garden Bouquet</figcaption></figure>
+          <figure><img src="assets/bouquet-amarillo.svg" alt="Bouquet real amarillo con girasoles de Heavenly Roses"><figcaption data-i18n="gallery9">Alegría en flores</figcaption></figure>
         </div>
       </div>
     </section>
@@ -217,7 +223,7 @@
         title: 'Heavenly Roses Floral Studio | Bouquets personalizados en Jacksonville',
         navCta: 'Quiero mi bouquet',
         heroTitle: 'Sorprende a tu persona especial con un bouquet creado solo para ella',
-        lead1: 'Hola, corazón. Soy Helena, florista en Jacksonville.',
+        lead1: 'Hola. Soy Helena, florista en Jacksonville.',
         lead2: 'Te ayudo a seleccionar las flores, los colores y el diseño perfecto para tu ocasión.',
         lead3: 'Es un placer ayudarte a crear ese detalle especial que hable por ti.',
         lead4: 'También creo experiencias florales para grupos y eventos con mi Bloom Bar Cart-Experience.',
@@ -227,7 +233,7 @@
         textMe: 'Envíame un texto', callMe: 'Llámame', emailMe: 'Escríbeme',
         photoNote: 'Flores naturales, diseñadas especialmente para ti.',
         galleryTitle: 'Bouquets reales, creados con amor',
-        gallery1: 'Delicado y romántico', gallery2: 'Color, amor y personalidad', gallery3: 'Flores que hablan por ti',
+        gallery1: 'Delicado y romántico', gallery2: 'Color, amor y personalidad', gallery3: 'Rose Box elegante', gallery4: 'Tulipanes delicados', gallery5: 'Rosas y orquídeas', gallery6: 'Flores que hablan por ti', gallery7: 'Rosas para enamorar', gallery8: 'Garden Bouquet', gallery9: 'Alegría en flores',
         offer: 'En Jacksonville, ayudo a cada persona detallista a sorprender a su persona especial con un bouquet personalizado, acompañándola en cada paso para seleccionar las flores, los colores y el diseño perfecto para su ocasión.',
         includesTitle: 'Qué incluye',
         include1: 'Mi acompañamiento y sugerencias en cada paso',
@@ -246,7 +252,7 @@
         title: 'Heavenly Roses Floral Studio | Custom Bouquets in Jacksonville',
         navCta: 'I want my bouquet',
         heroTitle: 'Surprise your special someone with a bouquet created just for them',
-        lead1: 'Hello, sweetheart. I’m Helena, a florist in Jacksonville.',
+        lead1: 'Hello. I’m Helena, a florist in Jacksonville.',
         lead2: 'I’ll help you choose the flowers, colors, and perfect design for your occasion.',
         lead3: 'It’s my pleasure to help you create a special detail that speaks for you.',
         lead4: 'I also create floral experiences for groups and events with my Bloom Bar Cart Experience.',
@@ -256,7 +262,7 @@
         textMe: 'Text me', callMe: 'Call me', emailMe: 'Email me',
         photoNote: 'Natural flowers, designed especially for you.',
         galleryTitle: 'Real bouquets, created with love',
-        gallery1: 'Delicate and romantic', gallery2: 'Color, love, and personality', gallery3: 'Flowers that speak for you',
+        gallery1: 'Delicate and romantic', gallery2: 'Color, love, and personality', gallery3: 'Elegant Rose Box', gallery4: 'Delicate tulips', gallery5: 'Roses and orchids', gallery6: 'Flowers that speak for you', gallery7: 'Roses to fall in love', gallery8: 'Garden Bouquet', gallery9: 'Joy in flowers',
         offer: 'In Jacksonville, I help thoughtful people surprise their special someone with a custom bouquet, guiding them every step of the way to choose the flowers, colors, and perfect design for their occasion.',
         includesTitle: 'What’s included',
         include1: 'My guidance and suggestions every step of the way',
@@ -275,7 +281,7 @@
         title: 'Heavenly Roses Floral Studio | Buquês personalizados em Jacksonville',
         navCta: 'Quero meu buquê',
         heroTitle: 'Surpreenda sua pessoa especial com um buquê criado só para ela',
-        lead1: 'Olá, querida. Sou Helena, florista em Jacksonville.',
+        lead1: 'Olá. Sou Helena, florista em Jacksonville.',
         lead2: 'Ajudo você a escolher as flores, as cores e o design perfeito para a sua ocasião.',
         lead3: 'É um prazer ajudar você a criar um detalhe especial que fale por você.',
         lead4: 'Também crio experiências florais para grupos e eventos com meu Bloom Bar Cart Experience.',
@@ -285,7 +291,7 @@
         textMe: 'Enviar texto', callMe: 'Ligar', emailMe: 'Enviar e-mail',
         photoNote: 'Flores naturais, criadas especialmente para você.',
         galleryTitle: 'Buquês reais, criados com amor',
-        gallery1: 'Delicado e romântico', gallery2: 'Cor, amor e personalidade', gallery3: 'Flores que falam por você',
+        gallery1: 'Delicado e romântico', gallery2: 'Cor, amor e personalidade', gallery3: 'Rose Box elegante', gallery4: 'Tulipas delicadas', gallery5: 'Rosas e orquídeas', gallery6: 'Flores que falam por você', gallery7: 'Rosas para apaixonar', gallery8: 'Garden Bouquet', gallery9: 'Alegria em flores',
         offer: 'Em Jacksonville, ajudo cada pessoa atenciosa a surpreender sua pessoa especial com um buquê personalizado, acompanhando cada passo para escolher as flores, as cores e o design perfeito para a ocasião.',
         includesTitle: 'O que está incluído',
         include1: 'Meu acompanhamento e sugestões em cada passo',
